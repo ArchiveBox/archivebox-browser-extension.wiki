@@ -20,3 +20,5 @@ Next, you will need to edit your config to include an API key. Using whatever me
 ## Extension Setup
 
 In the config section of the extension, set "ArchiveBox Base URL" to the base URL of your ArchiveBox instance. For example, `https://example.com`. Then in the "ArchiveBox API Key" field, enter the API key you set earlier.
+
+You can test to make sure that everything works by right clicking on a page then selecting "Archive Current Page".
