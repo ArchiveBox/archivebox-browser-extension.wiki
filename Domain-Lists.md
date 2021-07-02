@@ -15,7 +15,7 @@ You can add full domains (e.g. `example.com`) or domain wildcards (e.g. `*.examp
 
 ## Regexes
 
-You can also add regexes to test full URLs against, for more flexibility. To add a regex, toggle the **Regex?** checkbox before you add the entry. For example, if you wanted to automatically all Wikipedia wiki pages (all pages under `https://en.wikipedia.org/wiki`), you could add a regex like this:
+You can also add regexes to test full URLs against, for more flexibility. To add a regex, toggle the **Regex?** checkbox before you add the entry. For example, if you wanted to automatically archive all Wikipedia wiki pages (all pages under `https://en.wikipedia.org/wiki`), you could add a regex like this:
 
 ```
 https?:\/\/en\.wikipedia\.org\/wiki\/.+
