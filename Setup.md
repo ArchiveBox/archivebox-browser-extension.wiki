@@ -4,21 +4,12 @@ Thanks for installing ArchiveBox Exporter! Let's get you set up.
 
 First of all, you will need an instance of ArchiveBox server running somewhere. It needs to be accessible via HTTP.
 
-You will also need to install a special version of ArchiveBox with a special API route, while ArchiveBox works on an official one. You can install this version over your existing ArchiveBox by running this command:
+Second, you need to sign in to your ArchiveBox on the same browser the extension is installed on (it will share credentials).
 
-```shell
-# using docker
-docker build -t archivebox:temporary-add-api https://github.com/tjhorner/ArchiveBox.git#temporary-add-api
-docker run -it -v $PWD:/data archivebox:temporary-add-api init --setup
+## Setup
 
-# using pip or pip3
-pip install --upgrade "git+https://github.com/tjhorner/ArchiveBox@temporary-add-api"
-```
+Setup is super simple! All you need to do is set your ArchiveBox's base URL in the "Config" section of the extension. Enter it with the full protocol and hostname. For example, if your ArchiveBox is located at `https://example.com`, that is what you would set in this field.
 
-Next, you will need to edit your config to include an API key. Using whatever method you use to change your config, change `API_KEY` under `SERVER_CONFIG` to something unique and random.
+Configure the extension with the domains and regexes you'd like to archive (or, if you're in blocklist mode, domains/regexes you'd like to ignore), and you're done. URLs will automatically be sent to your ArchiveBox for archival every 15 minutes.
 
-## Extension Setup
-
-In the config section of the extension, set "ArchiveBox Base URL" to the base URL of your ArchiveBox instance. For example, `https://example.com`. Then in the "ArchiveBox API Key" field, enter the API key you set earlier.
-
-You can test to make sure that everything works by right clicking on a page then selecting "Archive Current Page".
+To test that everything works, right click on a page and choose "Archive Current Page" from the context menu, then check your ArchiveBox to see if it's there.
