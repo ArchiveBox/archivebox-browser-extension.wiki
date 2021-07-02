@@ -15,3 +15,7 @@ Setup is super simple! All you need to do is set your ArchiveBox's base URL in t
 Configure the extension with the domains and regexes you'd like to archive (or, if you're in blocklist mode, domains/regexes you'd like to ignore), and you're done. URLs will automatically be sent to your ArchiveBox for archival every 15 minutes. You can see more info regarding configuration [[here|Domain Lists]].
 
 To test that everything works, right click on a page and choose "Archive Current Page" from the context menu, then check your ArchiveBox to see if it's there.
+
+## Help
+
+If you are having issues setting up the extension, feel free to ask for help in the [discussions](https://github.com/tjhorner/archivebox-exporter/discussions) section.
