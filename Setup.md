@@ -4,7 +4,7 @@ Thanks for installing ArchiveBox Exporter! Let's get you set up.
 
 First of all, you will need an instance of ArchiveBox server running somewhere. It needs to be accessible via HTTP.
 
-Second, you need to sign in to your ArchiveBox on the same browser the extension is installed on (it will share credentials).
+Second, you need to sign in to your ArchiveBox on the same browser the extension is installed on (it will share credentials). Or, if your add page is public (i.e., you have `PUBLIC_ADD_VIEW` set to true), then you can just stay signed out.
 
 ## Setup
 
