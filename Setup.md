@@ -10,7 +10,7 @@ Second, you need to sign in to your ArchiveBox on the same browser the extension
 
 ## Setup
 
-Setup is super simple! All you need to do is set your ArchiveBox's base URL in the "Config" section of the extension. Enter it with the full protocol and hostname. For example, if your ArchiveBox is located at `https://example.com`, that is what you would set in this field.
+Setup is super simple! All you need to do is set your ArchiveBox's base URL in the "Config" section of the extension. Enter it with the full protocol, hostname, and port (if needed). For example, if your ArchiveBox instance is exposed to the internet with HTTPS and a domain set up at `https://archivebox.example.com`, that is what you would set in this field. Alternatively, if you are running ArchiveBox locally on port `8000` (not exposed with a public domain), you would enter: `http://localhost:8000`.
 
 Configure the extension with the domains and regexes you'd like to archive (or, if you're in blocklist mode, domains/regexes you'd like to ignore), and you're done. URLs will automatically be sent to your ArchiveBox for archival every 15 minutes. You can see more info regarding configuration [[here|Domain Lists]].
 
